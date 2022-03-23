@@ -4,3 +4,4 @@
 * [오브젝트 4장](https://github.com/akanrjskek/BackEndStudy/wiki/Object-4장)
 * [오브젝트 5장](https://github.com/akanrjskek/BackEndStudy/wiki/Object-5장)
 * [오브젝트 6장](https://github.com/akanrjskek/BackEndStudy/wiki/Object-6장)
+* [오브젝트 7장](https://github.com/akanrjskek/BackEndStudy/wiki/Object-7장)
