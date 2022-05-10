@@ -8,3 +8,6 @@
 
 ### 스프링 스터디(Alone)
 * [스프링 MVC 하루만에 배우기](https://github.com/akanrjskek/BackEndStudy/wiki/OneDaySpring)
+
+### Java(basic)
+* [숫자와 문자](https://github.com/akanrjskek/BackEndStudy/wiki/OneDaySpring)
