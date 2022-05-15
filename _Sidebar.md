@@ -10,4 +10,5 @@
 * [스프링 MVC 하루만에 배우기](https://github.com/akanrjskek/BackEndStudy/wiki/OneDaySpring)
 
 ### Java(basic)
-* [숫자와 문자](https://github.com/akanrjskek/BackEndStudy/wiki/NumberCharacter)
+* [기본 문법](https://github.com/akanrjskek/BackEndStudy/wiki/BasicGrammar)
+* [데이터](https://github.com/akanrjskek/BackEndStudy/wiki/Data)
