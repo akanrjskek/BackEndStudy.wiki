@@ -1,6 +1,7 @@
 # 데이터 타입
 
 ## 데이터 타입이란?
+|---|---|
 |8bit|1byte|
 |1024byte|1kilobyte|
 |1024kilobyte|1megabyte|
