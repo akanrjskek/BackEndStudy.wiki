@@ -10,6 +10,7 @@
 * [스프링 MVC 하루만에 배우기](https://github.com/akanrjskek/BackEndStudy/wiki/OneDaySpring)
 
 ### Java(basic)
+* [자바란?](https://github.com/akanrjskek/BackEndStudy/wiki/AboutJava)
 * [기본 문법](https://github.com/akanrjskek/BackEndStudy/wiki/NumberCharacter)
 * [데이터](https://github.com/akanrjskek/BackEndStudy/wiki/Data)
 * [연산자](https://github.com/akanrjskek/BackEndStudy/wiki/Operator)
