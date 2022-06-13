@@ -51,12 +51,12 @@
 ```
 class Variables
 {
-    int iv;
-    static int cv;
+    int iv; // 인스턴스변수
+    static int cv; // 클래스변수
 
     void method()
     {
-        int lv = 0;
+        int lv = 0; // 지역변수
     }
 }
 ```
