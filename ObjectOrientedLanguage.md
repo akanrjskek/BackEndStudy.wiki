@@ -112,6 +112,7 @@ class Card{
 ## 3.7 JVM의 메모리 구조
 - JVM의 3가지 영역
 1) 메서드(method) 영역
+  - JVM은
 2) 힙(heap)
 3) 호출스택(call stack or execution stack)
 
