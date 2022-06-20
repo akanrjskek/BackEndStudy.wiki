@@ -112,7 +112,7 @@ class Card{
 ## 3.7 JVM의 메모리 구조
 - JVM의 3가지 영역
 1) 메서드(method) 영역
-  - JVM은
+> 프로그램 실행 중 어떤 클래스가 실행되면, JVM은 해당 클래스의 클래스파일(*.class)을 읽어서 분석하여 클래스에 대한 정보(클래스 데이터)를 이곳에 저장한다. 이 때, 그 클래스의 클래스변수(class variable)도 이 영역에 함께 생성된다.
 2) 힙(heap)
 3) 호출스택(call stack or execution stack)
 
