@@ -12,3 +12,15 @@
 ## 4.3 오버로딩의 예
 > 오버로딩의 대표적인 예로는 println메서드가 있다. println메서드를 호출할 때 매개변수로 지정하는 값의 타입에 따라서 호출되는 println메서드가 달라진다.
 > PrintStream클래스에는 어떤 종류의 매개변수를 지정해도 출력할 수 있도록 10개의 오버로딩된 println메서드를 정의해놓고 있다.
+```
+void println()
+void println(boolean x)
+void println(char x)
+void println(char[] x)
+void println(double x)
+void println(float x)
+void println(int x)
+void println(long x)
+void println(Object x)
+void println(String x)
+```
