@@ -24,3 +24,7 @@ void println(long x)
 void println(Object x)
 void println(String x)
 ```
+
+## 4.4 오버로딩의 장점
+> 메서드의 가독성 증가
+> 메서드의 이름을 절약
