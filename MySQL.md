@@ -1,4 +1,4 @@
-* VARCHAR vs CHAR
+## VARCHAR vs CHAR
 > ### CHAR
 
 > - 고정길이 문자열 저장
