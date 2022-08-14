@@ -1,0 +1,1 @@
+* VARCHAR vs CHAR
