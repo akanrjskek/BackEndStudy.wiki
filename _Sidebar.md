@@ -20,4 +20,4 @@
 * [Chapter06 객체지향언어(1)](https://github.com/akanrjskek/BackEndStudy/wiki/ConStructor)
 
 ### DB
-* [MYSQL](https://github.com/akanrjskek/BackEndStudy/wiki/MySQL
+* [MYSQL](https://github.com/akanrjskek/BackEndStudy/wiki/MySQL)
